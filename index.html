@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- 
+        Accessibility Improvements:
+        - Added viewport for responsive scaling
+        - Checked color contrast using a Contrast Checker
+        - Ensured semantic landmarks (header, nav, main, aside, footer)
+        - Added skip link for keyboard users
+        - Improved link text clarity
+    -->
+
+    <title>Accessible Things to Do in Philadelphia</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- Skip Navigation Link for screen reader and keyboard users -->
+<a href="#maincontent" class="skip-link">Skip to main content</a>
+
+<header>
+    <h1>Things to Do in Philadelphia</h1>
+    <p>Events and activities happening around Philly</p>
+</header>
+
+<nav aria-label="Main Navigation">
+    <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Upcoming Events</a></li>
+        <li><a href="#">About Philadelphia</a></li>
+    </ul>
+</nav>
+
+<main id="maincontent">
+    <section aria-labelledby="events-heading">
+        <h2 id="events-heading">Upcoming Events (Next 30 Days)</h2>
+
+        <!-- Event 1 -->
+        <article>
+            <h3>Philadelphia Flyers vs. New York Rangers</h3>
+            <p><strong>Date:</strong> February 20, 2026</p>
+            <p><strong>Time:</strong> 7:00 PM</p>
+            <p><strong>Location:</strong> Wells Fargo Center</p>
+            <p>
+                <a href="https://www.wellsfargocenterphilly.com/events"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                   Buy tickets for Flyers vs. Rangers game (opens in new tab)
+                </a>
+            </p>
+        </article>
+
+        <!-- Event 2 -->
+        <article>
+            <h3>Philadelphia Museum of Art – Pay What You Wish Day</h3>
+            <p><strong>Date:</strong> February 23, 2026</p>
+            <p><strong>Time:</strong> 10:00 AM – 5:00 PM</p>
+            <p><strong>Location:</strong> Philadelphia Museum of Art</p>
+            <p>
+                <a href="https://philamuseum.org/visit"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                   View details for Pay What You Wish Day (opens in new tab)
+                </a>
+            </p>
+        </article>
+
+        <!-- Event 3 -->
+        <article>
+            <h3>Guided Nature Walk at Fairmount Park</h3>
+            <p><strong>Date:</strong> March 2, 2026</p>
+            <p><strong>Time:</strong> 11:00 AM</p>
+            <p><strong>Location:</strong> Fairmount Park</p>
+            <p>
+                <a href="https://myphillypark.org/events"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                   Register for Guided Nature Walk (opens in new tab)
+                </a>
+            </p>
+        </article>
+
+    </section>
+</main>
+
+<aside aria-labelledby="why-visit">
+    <h2 id="why-visit">Why Visit Philadelphia?</h2>
+    <p>
+        Philadelphia offers a mix of history, sports, art, and outdoor activities.
+        From museums and concerts to parks and food markets, there is always
+        something happening in the city.
+    </p>
+</aside>
+
+<footer>
+    <p>&copy; 2026 Selton | CIS 130 Week 7 Accessible Redesign</p>
+</footer>
+
+</body>
+</html>
